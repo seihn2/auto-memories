@@ -1,0 +1,11 @@
+/.venv
+__pycache__/
+*.pyc
+.DS_Store
+.env
+ocr_overlay_app/.env
+ocr_overlay_app/tmp_files/
+ocr_overlay_app/*.log
+ocr_overlay_app/.mypy_cache/
+ocr_overlay_app/.pytest_cache/
+
